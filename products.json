@@ -1,0 +1,110 @@
+[
+  {
+    "id": "doc-001",
+    "title": "Laptop para desarrollo de software",
+    "content": "Laptop orientada a desarrolladores de software. Cuenta con procesador de alto rendimiento, 32 GB de memoria RAM, almacenamiento SSD de 1 TB y pantalla de 15 pulgadas. Es adecuada para ejecutar contenedores, entornos de desarrollo, máquinas virtuales y herramientas de análisis de datos.",
+    "category": "Computadoras",
+    "productId": "PROD-LAP-001",
+    "createdDate": "2026-07-28T10:00:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-002",
+    "title": "Laptop ligera para trabajo remoto",
+    "content": "Equipo portátil ligero diseñado para trabajo remoto y productividad. Incluye 16 GB de memoria RAM, unidad SSD de 512 GB, cámara de alta definición y batería de larga duración. Es adecuada para videollamadas, documentos, hojas de cálculo y navegación web.",
+    "category": "Computadoras",
+    "productId": "PROD-LAP-002",
+    "createdDate": "2026-07-28T10:05:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-003",
+    "title": "Monitor 4K para diseño gráfico",
+    "content": "Monitor de 27 pulgadas con resolución 4K y amplia cobertura de color. Está dirigido a profesionales de diseño gráfico, edición de fotografías y producción de contenido audiovisual. Incluye conexión HDMI, DisplayPort y ajuste ergonómico de altura.",
+    "category": "Monitores",
+    "productId": "PROD-MON-001",
+    "createdDate": "2026-07-28T10:10:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-004",
+    "title": "Monitor para oficina y productividad",
+    "content": "Monitor Full HD de 24 pulgadas adecuado para tareas de oficina. Ofrece modo de lectura, reducción de luz azul y soporte ajustable. Es útil para trabajar con correo electrónico, documentos, sistemas administrativos y aplicaciones empresariales.",
+    "category": "Monitores",
+    "productId": "PROD-MON-002",
+    "createdDate": "2026-07-28T10:15:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-005",
+    "title": "Teclado mecánico para programación",
+    "content": "Teclado mecánico con distribución en español, iluminación configurable y teclas de respuesta rápida. Está diseñado para programación, escritura prolongada y uso profesional. Incluye conexión USB y estructura resistente.",
+    "category": "Accesorios",
+    "productId": "PROD-ACC-001",
+    "createdDate": "2026-07-28T10:20:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-006",
+    "title": "Mouse ergonómico inalámbrico",
+    "content": "Mouse inalámbrico con diseño ergonómico para reducir la tensión en la mano durante jornadas prolongadas. Cuenta con botones programables, sensibilidad ajustable y batería recargable. Es apropiado para oficina y trabajo remoto.",
+    "category": "Accesorios",
+    "productId": "PROD-ACC-002",
+    "createdDate": "2026-07-28T10:25:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-007",
+    "title": "Audífonos con cancelación de ruido",
+    "content": "Audífonos inalámbricos con cancelación activa de ruido y micrófono integrado. Son adecuados para videollamadas, concentración en espacios abiertos y reproducción de música. Ofrecen conexión Bluetooth y batería de larga duración.",
+    "category": "Audio",
+    "productId": "PROD-AUD-001",
+    "createdDate": "2026-07-28T10:30:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-008",
+    "title": "Bocina portátil resistente al agua",
+    "content": "Bocina Bluetooth portátil con resistencia al agua, sonido estéreo y batería recargable. Está diseñada para actividades al aire libre, reuniones y viajes. Permite conectarse de manera inalámbrica con teléfonos y computadoras.",
+    "category": "Audio",
+    "productId": "PROD-AUD-002",
+    "createdDate": "2026-07-28T10:35:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-009",
+    "title": "Teléfono con cámara de alta resolución",
+    "content": "Teléfono inteligente con cámara principal de alta resolución, estabilización de imagen y modo nocturno. Incluye pantalla OLED, almacenamiento de 256 GB y batería para todo el día. Está orientado a fotografía y creación de contenido.",
+    "category": "Telefonía",
+    "productId": "PROD-TEL-001",
+    "createdDate": "2026-07-28T10:40:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-010",
+    "title": "Teléfono económico para uso diario",
+    "content": "Teléfono inteligente de precio accesible para llamadas, mensajería, redes sociales y navegación web. Cuenta con pantalla de 6 pulgadas, almacenamiento expandible y batería de larga duración.",
+    "category": "Telefonía",
+    "productId": "PROD-TEL-002",
+    "createdDate": "2026-07-28T10:45:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-011",
+    "title": "Silla ergonómica para oficina",
+    "content": "Silla de oficina con soporte lumbar, descansabrazos ajustables y respaldo de malla transpirable. Está diseñada para mejorar la postura durante jornadas de trabajo prolongadas y reducir molestias en la espalda.",
+    "category": "Mobiliario",
+    "productId": "PROD-MOB-001",
+    "createdDate": "2026-07-28T10:50:00Z",
+    "embedding": null
+  },
+  {
+    "id": "doc-012",
+    "title": "Escritorio ajustable de altura",
+    "content": "Escritorio eléctrico con altura ajustable que permite trabajar sentado o de pie. Incluye memoria para guardar posiciones, superficie amplia y estructura estable. Es adecuado para oficinas y espacios de trabajo en casa.",
+    "category": "Mobiliario",
+    "productId": "PROD-MOB-002",
+    "createdDate": "2026-07-28T10:55:00Z",
+    "embedding": null
+  }
+]
